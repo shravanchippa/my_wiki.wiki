@@ -1,0 +1,25 @@
+ftddev1@ftddev1-recovary:~$ vi .kermrc
+
+set line /dev/ttyUSB0
+
+set speed 115200
+
+set carrier-watch off
+
+set handshake none
+
+set flow-control none
+
+robust
+
+set file type bin
+
+set file name lit
+
+set rec pack 1000
+
+set send pack 1000
+
+set window 5
+
+set transmit linefeed on
