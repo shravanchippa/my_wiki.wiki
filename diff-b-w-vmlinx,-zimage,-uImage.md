@@ -1,3 +1,5 @@
+https://templeofelectronics.wordpress.com/2018/12/29/what-is-the-difference-between-image-zimage-uimage-in-linux-kernel/
+
 **Image:** The generic Linux kernel binary image file.
 
 **vmlinux:** This is the Linux kernel in an statically linked executable file format. Generally, you don’t have to worry about this file, it’s just a intermediate step in the boot procedure.The raw vmlinux file may be useful for debugging purposes.
